@@ -1,0 +1,42 @@
+CREATE DATABASE `library` /*!40100 DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci */ /*!80016 DEFAULT ENCRYPTION='N' */;
+
+
+CREATE TABLE `books` (
+  `bookid` int NOT NULL AUTO_INCREMENT,
+  `bookname` varchar(100) NOT NULL,
+  `author` varchar(100) NOT NULL,
+  `category` varchar(50) NOT NULL,
+  `price` decimal(10,2) NOT NULL,
+  `quantity` int NOT NULL DEFAULT '0',
+  PRIMARY KEY (`bookid`),
+  CONSTRAINT `books_chk_1` CHECK ((`price` >= 0)),
+  CONSTRAINT `books_chk_2` CHECK ((`quantity` >= 0))
+) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+
+
+
+
+CREATE TABLE `issudetails` (
+  `issue_id` int NOT NULL AUTO_INCREMENT,
+  `student_id` int NOT NULL,
+  `book_id` int NOT NULL,
+  `issue_date` date NOT NULL,
+  `due_date` date NOT NULL,
+  `return_date` date DEFAULT NULL,
+  `fine` double DEFAULT '0',
+  `status` varchar(20) NOT NULL DEFAULT 'ISSUED',
+  PRIMARY KEY (`issue_id`)
+) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+
+
+
+
+CREATE TABLE `students` (
+  `student_id` int NOT NULL AUTO_INCREMENT,
+  `name` varchar(100) NOT NULL,
+  `roll_number` varchar(50) NOT NULL,
+  `course` varchar(50) NOT NULL,
+  `mobile_number` varchar(15) NOT NULL,
+  PRIMARY KEY (`student_id`)
+) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+
