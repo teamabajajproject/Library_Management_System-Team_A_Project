@@ -132,18 +132,11 @@ Stores book issue and return transaction details.
 
 1. Start your MySQL Server.
 2. Open MySQL Workbench.
-3. Open the `dbms.txt` file available in the project folder.
+3. Open the `dbms.sql` file available in the project folder.
 4. Execute the complete SQL script.
 5. Refresh the Schemas panel.
 6. Verify that the `library` database and all three tables are created successfully.
 
-Alternatively, execute the following command from the project directory:
-
-```bash
-mysql -u root -p < dbms.txt
-```
-
-Enter your MySQL password when prompted.
 
 ## Database Configuration
 
