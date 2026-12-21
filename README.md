@@ -62,7 +62,7 @@ LibraryManagementSystem/
 │               ├── IssuedBook.java
 │               └── Students.java
 │
-├── dbms.txt
+├── dbms.sql
 ├── .settings/
 ├── .classpath
 └── .project
@@ -82,7 +82,7 @@ Make sure you have installed the following software:
 
 The application uses a MySQL database named **`library`**.
 
-The project includes a `dbms.txt` file containing the SQL script to create the database and its tables.
+The project includes a `dbms.sql` file containing the SQL script to create the database and its tables.
 
 ### Database Tables
 
