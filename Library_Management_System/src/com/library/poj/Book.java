@@ -9,6 +9,8 @@ public class Book {
 	Double price;
 	int quantity;
 
+	public Book(){}
+
 	public Book(int bookId, String bookName, String author, String category, Double price, int quantity) {
 
 		super();

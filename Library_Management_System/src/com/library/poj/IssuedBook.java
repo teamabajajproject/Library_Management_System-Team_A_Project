@@ -13,6 +13,8 @@ public class IssuedBook {
 	private double fine;
 	private String status;
 
+	public IssuedBook(){}
+
 	public IssuedBook(int issueId, int studentId, int bookId, LocalDate issueDate, LocalDate dueDate,
 			LocalDate returnDate, double fine, String status) {
 		this.issueId = issueId;

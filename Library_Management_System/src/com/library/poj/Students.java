@@ -8,6 +8,8 @@ public class Students {
 	private String course;
 	private String mobile_number;
 
+	public Students(){}
+
 	public Students(int student_id, String name, String roll_number, String course, String mobile_number) {
 		super();
 		this.student_id = student_id;
